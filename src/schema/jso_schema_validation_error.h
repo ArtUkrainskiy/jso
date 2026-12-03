@@ -53,6 +53,9 @@ void jso_schema_validation_errors_branch_free(
 
 void jso_schema_validation_position_clear_errors(jso_schema_validation_position *pos);
 
+jso_rc jso_schema_validation_position_report_error(
+		jso_schema *schema, jso_schema_validation_position *pos);
+
 jso_schema_validation_result jso_schema_validation_value_type_error_ex(
 		jso_schema_validation_position *pos, jso_value_type expected,
 		jso_value_type expected_alternative, jso_value_type actual);
